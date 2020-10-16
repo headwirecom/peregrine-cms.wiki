@@ -76,3 +76,9 @@ The `tab` component has to always be wrapped into a `wrapper`. Otherwise the con
 </tabs-wrapper>
 ```
 ## Preview
+### Horizontal
+![tab-01-open.png](https://github.com/headwirecom/peregrine-cms/blob/develop/docs/img/generic-tab-component/tab-01-open.png)
+![tab-02-open.png](https://github.com/headwirecom/peregrine-cms/blob/develop/docs/img/generic-tab-component/tab-02-open.png)
+![tab-03-open.png](https://github.com/headwirecom/peregrine-cms/blob/develop/docs/img/generic-tab-component/tab-03-open.png)
+### Vertical
+![vertical-tab-02-open.png](https://github.com/headwirecom/peregrine-cms/blob/develop/docs/img/generic-tab-component/vertical-tab-02-open.png)
