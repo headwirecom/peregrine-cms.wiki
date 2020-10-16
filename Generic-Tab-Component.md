@@ -7,32 +7,34 @@ The `tab` component has to always be wrapped into a `wrapper`. Otherwise the con
 
 > _The current default color-palette for it is open for improvement_
 
-# Specifications
-## Attributes
-### Wrapper
-* **`direction`**
+# Attributes
+## Wrapper
+* ### direction
   > Determines the layout direction
   * `horizontal` [default]
   * `vertical`
-* **`classes`**
+* ### classes
   > add custom classes
   * `any string`
 
-### Tab
-* **`label`**
+## Tab
+* ### label
   > Set the label of the tab-link. Leave empty for icon-only tab-link
   * `any string`
-* **`title`**
+* ### title
   > Set the title of the tab-link. If left empty the `label` is used
   * `any string`
-* **`icon`** (REQUIRES `iconLib` to be set!)
+* ### icon 
+  **requires `iconLib` to be set!**
   > Set the icon of the tab-link. Supported icons depend on chosen icon library. See `iconLib` for links to lists
   * `any strings` 
-* **`iconLib`**
+* ### iconLib
   > Define the icon library to be used
   * `materialize` ([list](https://material.io/resources/icons/?style=baseline))
   * `font-awesome` ([list](https://fontawesome.com/v4.7.0/icons/))
-* **`classes`**
+* ### classes
   > Set custom classes for tab-link
   * `any string`
 
+# Example
+## Code
