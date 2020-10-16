@@ -2,8 +2,8 @@
 The generic tab component is an easy way to display content in a tab-layout on the admin-ui.
 Doesn't matter if you plan on horizontal or vertical layout.
 
-There is actually 2 components. The generic tab component ([`tab`](https://github.com/headwirecom/peregrine-cms/blob/develop/admin-base/ui.apps/src/main/content/jcr_root/apps/admin/components/tab/template.vue)) and the tabwrapper ([`wrapper`](https://github.com/headwirecom/peregrine-cms/blob/develop/admin-base/ui.apps/src/main/content/jcr_root/apps/admin/components/tabswrapper/template.vue)).
-The `tab` component has to always be wrapped into a `wrapper`. Otherwise the content wont display properly and an error is thrown in the console.
+There are actually two components. The generic tab component ([`tab`](https://github.com/headwirecom/peregrine-cms/blob/develop/admin-base/ui.apps/src/main/content/jcr_root/apps/admin/components/tab/template.vue)) and the tabwrapper ([`wrapper`](https://github.com/headwirecom/peregrine-cms/blob/develop/admin-base/ui.apps/src/main/content/jcr_root/apps/admin/components/tabswrapper/template.vue)).
+The `tab` component must always be wrapped into a `wrapper`. Otherwise the content wont display properly and an error is thrown in the console.
 
 > _The current default color-palette for it is open for improvement_
 
