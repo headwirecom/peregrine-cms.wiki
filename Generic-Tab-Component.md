@@ -38,3 +38,41 @@ The `tab` component has to always be wrapped into a `wrapper`. Otherwise the con
 
 # Example
 ## Code
+```xml
+<tabs-wrapper
+  jcr:primaryType="nt:unstructured"
+  sling:resourceType="admin/components/tabswrapper">
+
+    <tab-01 jcr:primaryType="nt:unstructured"
+      sling:resourceType="admin/components/tab"
+      label="tab-01 label"
+      title="tab-01 title"
+      icon="home"
+      iconLib="font-awesome">
+        <text jcr:primaryType="nt:unstructured"
+          sling:resourceType="pagerendervue/components/base"
+          text="This is tab-01 content"/>
+    </tab-01>
+  
+    <tab-02 jcr:primaryType="nt:unstructured"
+      sling:resourceType="admin/components/tab"
+      label="tab-02 Label"
+      title="tab-02 title (label only)">
+        <text jcr:primaryType="nt:unstructured"
+          sling:resourceType="pagerendervue/components/base"
+          text="THE LABEL ONLY TAB!! This is tab-02 content"/>
+    </tab-02>
+    
+    <tab-03 jcr:primaryType="nt:unstructured"
+      sling:resourceType="admin/components/tab"
+      title="tab-03 title (icon only)"
+      icon="car"
+      iconLib="font-awesome">
+        <text jcr:primaryType="nt:unstructured"
+          sling:resourceType="pagerendervue/components/base"
+          text="THE ICON ONLY TAB!! This is tab-03 content"/>
+    </tab-03>
+
+</tabs-wrapper>
+```
+## Preview
