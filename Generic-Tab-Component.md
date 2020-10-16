@@ -41,7 +41,8 @@ The `tab` component has to always be wrapped into a `wrapper`. Otherwise the con
 ```xml
 <tabs-wrapper
   jcr:primaryType="nt:unstructured"
-  sling:resourceType="admin/components/tabswrapper">
+  sling:resourceType="admin/components/tabswrapper"
+  direction="horizontal"> <!-- or 'vertical' for the Vertical example -->
 
     <tab-01 jcr:primaryType="nt:unstructured"
       sling:resourceType="admin/components/tab"
