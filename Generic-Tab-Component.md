@@ -25,7 +25,7 @@ The `tab` component must always be wrapped into a `wrapper`. Otherwise the conte
   > Set the title of the tab-link. If left empty the `label` is used
   * `any string`
 * ### icon 
-  **requires `iconLib` to be set!**
+  **requires [`iconLib`](https://github.com/headwirecom/peregrine-cms/wiki/Generic-Tab-Component#iconlib) to be set!**
   > Set the icon of the tab-link. Supported icons depend on chosen icon library. See `iconLib` for links to lists
   * `any strings` 
 * ### iconLib
